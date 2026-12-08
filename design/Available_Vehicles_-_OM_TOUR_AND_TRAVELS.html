@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Available Vehicles — OM TOUR AND TRAVELS</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-container": "#102b46",
+            "on-background": "#191c1e",
+            "on-primary-fixed-variant": "#304865",
+            "surface-container": "#eceef1",
+            "secondary-fixed-dim": "#ffb95f",
+            "surface-container-highest": "#e0e3e6",
+            "on-error-container": "#93000a",
+            "inverse-primary": "#b0c8eb",
+            "outline": "#74777e",
+            "surface-tint": "#48607e",
+            "surface-dim": "#d8dadd",
+            "on-primary-fixed": "#001d36",
+            "on-surface-variant": "#43474d",
+            "tertiary-fixed": "#ffddb7",
+            "on-secondary-fixed": "#2a1700",
+            "secondary-container": "#fea619",
+            "tertiary": "#211200",
+            "primary-fixed": "#d2e4ff",
+            "inverse-surface": "#2d3133",
+            "outline-variant": "#c3c6ce",
+            "on-surface": "#191c1e",
+            "on-secondary-container": "#684000",
+            "surface-container-high": "#e6e8eb",
+            "tertiary-fixed-dim": "#ebbf8b",
+            "on-tertiary-fixed-variant": "#5f4118",
+            "surface-variant": "#e0e3e6",
+            "secondary-fixed": "#ffddb8",
+            "on-primary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "surface-container-low": "#f2f4f7",
+            "background": "#f7f9fc",
+            "on-tertiary-container": "#b08a5a",
+            "primary": "#00162c",
+            "on-primary-container": "#7a93b3",
+            "on-secondary-fixed-variant": "#653e00",
+            "surface-bright": "#f7f9fc",
+            "on-tertiary-fixed": "#2a1700",
+            "surface-container-lowest": "#ffffff",
+            "inverse-on-surface": "#eff1f4",
+            "primary-fixed-dim": "#b0c8eb",
+            "error": "#ba1a1a",
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "tertiary-container": "#3d2400",
+            "surface": "#f7f9fc",
+            "secondary": "#855300",
+            "error-container": "#ffdad6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "margin": "2rem",
+            "gutter-mobile": "1rem",
+            "gutter": "1.5rem",
+            "margin-mobile": "1rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "title-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "label-sm": ["Inter"],
+            "label-md": ["Inter"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-lowest dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-4 md:px-8 h-16 md:h-20">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2.5 group" href="#">
+<div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-secondary-container">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary dark:text-inverse-primary tracking-tight">OM TOUR AND TRAVELS</span>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Home</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-secondary-container pb-1 font-label-lg text-label-lg" href="#">Available Vehicles</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Destinations</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Fare Chart</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Services</a>
+<a class="text-on-surface-variant dark:text-inverse-on-surface font-label-lg text-label-lg hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Contact Us</a>
+</nav>
+<!-- Trailing Primary Action & Mobile Menu Button -->
+<div class="flex items-center gap-3">
+<button class="hidden sm:inline-flex items-center justify-center bg-secondary-container text-primary font-label-lg text-label-lg px-5 py-2.5 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150 shadow-sm" onclick="openBookingModal('General Inquiry')">
+          BOOK NOW
+        </button>
+<button aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-primary hover:bg-surface-container-low transition-colors" id="mobile-menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden bg-surface-container-lowest px-4 pb-4 pt-2 shadow-md" id="mobile-menu">
+<nav class="flex flex-col gap-3">
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2 px-3 rounded-lg hover:bg-surface-container-low" href="#">Home</a>
+<a class="text-primary font-bold bg-primary-fixed/40 font-label-lg text-label-lg py-2 px-3 rounded-lg" href="#">Available Vehicles</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2 px-3 rounded-lg hover:bg-surface-container-low" href="#">Destinations</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2 px-3 rounded-lg hover:bg-surface-container-low" href="#">Fare Chart</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2 px-3 rounded-lg hover:bg-surface-container-low" href="#">Services</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2 px-3 rounded-lg hover:bg-surface-container-low" href="#">Contact Us</a>
+<button class="mt-2 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 rounded-lg" onclick="openBookingModal('General Inquiry')">
+          BOOK NOW
+        </button>
+</nav>
+</div>
+</header>
+<main class="flex-1">
+<!-- Prominent Notice Banner -->
+<section class="bg-primary-container text-on-primary">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex items-center justify-center gap-3 text-center">
+<span class="material-symbols-outlined text-secondary-container shrink-0" data-icon="info">info</span>
+<p class="font-label-lg text-label-lg text-on-primary">
+          Vehicle availability is subject to confirmation. Vehicles are arranged through associated vehicle providers.
+        </p>
+</div>
+</section>
+<!-- Page Header & Category Filter Bar -->
+<section class="bg-surface-container-lowest border-b border-outline-variant/40">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low text-primary-container font-label-md text-label-md mb-3">
+<span class="material-symbols-outlined text-secondary" data-icon="verified">verified</span>
+              Bhopal &amp; Madhya Pradesh Fleet
+            </span>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Available Vehicles</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2 max-w-2xl">
+              Well-maintained sedans, SUVs, passenger vans, and tempo travellers for outstation trips, airport transfers, and corporate travel.
+            </p>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low px-4 py-3 rounded-xl border border-outline-variant/50">
+<span class="material-symbols-outlined text-primary-container" data-icon="support_agent">support_agent</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">24/7 Booking Desk</p>
+<p class="font-label-lg text-label-lg text-primary">Bhopal, Madhya Pradesh</p>
+</div>
+</div>
+</div>
+<!-- Category Filter Tabs -->
+<div aria-label="Vehicle Categories" class="mt-8 flex flex-wrap items-center gap-2.5" role="tablist">
+<button class="filter-tab px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary transition-all duration-200 active:scale-95" data-filter="all" onclick="filterVehicles('all')">
+            All Vehicles
+          </button>
+<button class="filter-tab px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary transition-all duration-200 active:scale-95" data-filter="sedan" onclick="filterVehicles('sedan')">
+            Sedan Cars
+          </button>
+<button class="filter-tab px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary transition-all duration-200 active:scale-95" data-filter="suv" onclick="filterVehicles('suv')">
+            SUV Cars
+          </button>
+<button class="filter-tab px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary transition-all duration-200 active:scale-95" data-filter="van" onclick="filterVehicles('van')">
+            Passenger Vans
+          </button>
+<button class="filter-tab px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary transition-all duration-200 active:scale-95" data-filter="group" onclick="filterVehicles('group')">
+            Group Travel
+          </button>
+</div>
+</div>
+</section>
+<!-- Vehicle Grid -->
+<section class="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="vehicle-grid">
+<!-- 1. Hyundai Aura (Sedan Cars) -->
+<article class="vehicle-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col" data-category="sedan">
+<div class="relative aspect-video w-full bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, modern white Hyundai Aura compact sedan parked on a sunlit asphalt road near a contemporary glass building in Bhopal. The lighting is bright, crisp morning daylight, highlighting the sleek aerodynamic lines of the car. The overall aesthetic is corporate, minimalist, and trustworthy, matching a light-mode travel platform with deep navy and warm amber accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYUMdtKNtV7yG_gT5g0-o8DpmKVl0Z4BY4VCBKOveiofpliEnhKObGG-fSCRbjGAgvXY2WcYzv9QEhVgISg34QsAIbPh5Oj1UgV26UhshAiDN9KSRztcl7AegGf2sk_-Kd1w0CienAZVAegLUau4pSswfBTU8qho0wnV9xy561DmyGSOEWGIY8HYFiuC7C9x1yni3KLwSxiuHJoQm_97vG8g13-UIe0eqRtan0Kxg"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-on-primary font-label-md text-label-md backdrop-blur-sm">
+              Sedan Cars
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title-md text-title-md text-primary">Hyundai Aura</h2>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary-container font-label-sm text-label-sm">
+                Full AC
+              </span>
+</div>
+<!-- Specs Chips -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+                4+1 Seater
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="luggage">luggage</span>
+                2 Large Bags
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="ac_unit">ac_unit</span>
+                AC
+              </span>
+</div>
+<!-- Pricing & Minimum Distance -->
+<div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Indicative Rate</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-0.5">₹XX/km</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Min. Distance</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">XXX km/day</p>
+</div>
+</div>
+<button class="mt-6 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 px-4 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150" onclick="openBookingModal('Hyundai Aura (Sedan Cars)')">
+              Book This Vehicle
+            </button>
+</div>
+</article>
+<!-- 2. Maruti Suzuki Dzire (Sedan Cars) -->
+<article class="vehicle-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col" data-category="sedan">
+<div class="relative aspect-video w-full bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A pristine silver Maruti Suzuki Dzire sedan photographed at a three-quarter front angle on a clean,tree-lined avenue in India. Soft, high-key natural daylight creates a bright, welcoming, and professional atmosphere. The composition is uncluttered and modern, complementing a corporate travel UI with deep navy and warm amber highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1tf_jG2r56Byc5r5fUajfU9DPMO1ogGgGmq4vAl2_zpD6Hj1yoTxMO4ugmsW9mj-Pbk6cwyV1UfqEWXBCGED1dRyXKxp3qIIidHNC7cJ4yV9FodHokMygxIQCK2K3yMgNKqulpL9PBmgCUjpKsJQRLvU1LzkaoqHsGVLVfZBAMaV5HpGYxEd728LJe7yuUEpYqGwvu5sfWN6Zvd5Tt4eCrZo3y2gOe9bnALPKZW8"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-on-primary font-label-md text-label-md backdrop-blur-sm">
+              Sedan Cars
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title-md text-title-md text-primary">Maruti Suzuki Dzire</h2>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary-container font-label-sm text-label-sm">
+                Full AC
+              </span>
+</div>
+<!-- Specs Chips -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+                4+1 Seater
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="luggage">luggage</span>
+                2 Large Bags
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="ac_unit">ac_unit</span>
+                AC
+              </span>
+</div>
+<!-- Pricing & Minimum Distance -->
+<div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Indicative Rate</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-0.5">₹XX/km</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Min. Distance</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">XXX km/day</p>
+</div>
+</div>
+<button class="mt-6 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 px-4 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150" onclick="openBookingModal('Maruti Suzuki Dzire (Sedan Cars)')">
+              Book This Vehicle
+            </button>
+</div>
+</article>
+<!-- 3. Mahindra Scorpio (SUV Cars) -->
+<article class="vehicle-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col" data-category="suv">
+<div class="relative aspect-video w-full bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A bold, deep-navy or white Mahindra Scorpio SUV parked on a scenic highway overlook in Madhya Pradesh. Bright, clear afternoon sunlight emphasizes its rugged, reliable stance and spacious build. The photography is crisp and high-resolution, designed to fit seamlessly into a modern, light-mode corporate travel interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNUvYnVF7DQCNiIAjbDD1YCKZIrPAo5wJAe5PAntIG1CwOUCo362OzXRH-ZgJ3yQJN6pZ0lprdSyFYk0QJD5SYfe7N1ShZZxdiuy0bTziqKAYAzBu3L1yYvizI3kS_9PmifVaAOTPl4wE_yC28SCgFo4ZgIUmbABFkeF8Qz8P1c54641vDFcIXLWN22p9L7BF7bjM8astKgzWhcz6wQII3Qx5LpM40EIPQuUj1ZpU"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-on-primary font-label-md text-label-md backdrop-blur-sm">
+              SUV Cars
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title-md text-title-md text-primary">Mahindra Scorpio</h2>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary-container font-label-sm text-label-sm">
+                Dual Zone AC
+              </span>
+</div>
+<!-- Specs Chips -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+                6+1 / 7+1 Seater
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="luggage">luggage</span>
+                4 Large Bags
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="ac_unit">ac_unit</span>
+                AC
+              </span>
+</div>
+<!-- Pricing & Minimum Distance -->
+<div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Indicative Rate</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-0.5">₹XX/km</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Min. Distance</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">XXX km/day</p>
+</div>
+</div>
+<button class="mt-6 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 px-4 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150" onclick="openBookingModal('Mahindra Scorpio (SUV Cars)')">
+              Book This Vehicle
+            </button>
+</div>
+</article>
+<!-- 4. Maruti Suzuki Eeco (Passenger Vans) -->
+<article class="vehicle-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col" data-category="van">
+<div class="relative aspect-video w-full bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean white Maruti Suzuki Eeco passenger van parked neatly in a bright urban driveway. High-key natural lighting highlights its practical, spacious interior and sliding doors. The image has a clean, minimalist corporate aesthetic with subtle neutral tones that harmonize with a light-mode travel website." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbSzyr9BbZDc54bCCl5nV8ZEG5hKoqcF9czM490d9mY6Qn9hg45W4DWPWkoVZFKzG74DzNQJ-u9dam6Orj1ZcqyxaUbu4ieI92nDJ5T7ODoE6Xa5GEswiW8qWnEJlKLHRNF11jRlIyFojYDm9ydNKClzidQ2iSTwbvg_NEwqOWRDhIuq2j-TH_i6dyiS69RsyUbi8Yk2MUT8y_rNT4uSXaiPcOINT0HJOe6ZLYiaA"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-on-primary font-label-md text-label-md backdrop-blur-sm">
+              Passenger Vans
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title-md text-title-md text-primary">Maruti Suzuki Eeco</h2>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary-container font-label-sm text-label-sm">
+                AC / Non-AC
+              </span>
+</div>
+<!-- Specs Chips -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+                6+1 Seater
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="luggage">luggage</span>
+                3 Medium Bags
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="ac_unit">ac_unit</span>
+                AC Available
+              </span>
+</div>
+<!-- Pricing & Minimum Distance -->
+<div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Indicative Rate</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-0.5">₹XX/km</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Min. Distance</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">XXX km/day</p>
+</div>
+</div>
+<button class="mt-6 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 px-4 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150" onclick="openBookingModal('Maruti Suzuki Eeco (Passenger Vans)')">
+              Book This Vehicle
+            </button>
+</div>
+</article>
+<!-- 5. Other Passenger Vans (Passenger Vans) -->
+<article class="vehicle-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col" data-category="van">
+<div class="relative aspect-video w-full bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern, well-maintained silver multi-purpose passenger van parked at a clean travel hub under bright, even daylight. The vehicle looks spacious and comfortable for family or corporate group transfers. The visual style is crisp, corporate, and approachable, fitting a light-mode UI with deep navy and warm amber accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2EjED3L2_bALstrEUjGxCGaYEINnYgY28kwD996T-GqAmstrEOhRNl8NyvTrUDNfiueYfJ62wmvPZoo_p1cS-9ywVftBBd8aZ1PmIPf1XLzjgyi9qQ0MRAraCLknHNT49HO68KY6fsyVTD-_XboTwCE73MBXdIBxF1vOaLr0I0fNKUkAvrJCmVy9072J5esF9_w_u-9OCXgchBahSMmcZJ3pNoby9OnN8DRqbwd8"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-on-primary font-label-md text-label-md backdrop-blur-sm">
+              Passenger Vans
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title-md text-title-md text-primary">Other Passenger Vans</h2>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary-container font-label-sm text-label-sm">
+                Full AC
+              </span>
+</div>
+<!-- Specs Chips -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+                7+1 / 8+1 Seater
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="luggage">luggage</span>
+                4 Large Bags
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="ac_unit">ac_unit</span>
+                AC
+              </span>
+</div>
+<!-- Pricing & Minimum Distance -->
+<div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Indicative Rate</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-0.5">₹XX/km</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Min. Distance</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">XXX km/day</p>
+</div>
+</div>
+<button class="mt-6 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 px-4 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150" onclick="openBookingModal('Other Passenger Vans (Passenger Vans)')">
+              Book This Vehicle
+            </button>
+</div>
+</article>
+<!-- 6. Tempo Traveller (Group Travel) -->
+<article class="vehicle-card bg-surface-container-lowest rounded-xl border border-outline-variant/60 overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-200 flex flex-col" data-category="group">
+<div class="relative aspect-video w-full bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A modern white Force Tempo Traveller luxury tourist coach parked on a clean, wide highway rest stop in Madhya Pradesh. Bright, clear daylight showcases its large panoramic windows and spacious group-travel exterior. The photography is crisp and trustworthy, aligned with a corporate light-mode design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJMSufHwnfHpOxtbS38WY00TG5cBz4YFl2WYsJ58pKWQhBJCUpUyxLewlCv6LgQLC5G8JQ_7nGxdJx70TLMIyKLz23p7Ei7f7_oVWjZU7sfc4pjUdnVCmGbk2j--EVEd3KXAm8YdUUN_dEGmB0I5-b3xrH0FFfKaaZhZjJ_wFlDgwTxFSgVfaTlEue0gX0j7x4Sjp6Ok6VysXYV52wjyUEDAKYx4OykPwjnj0IyP0"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-on-primary font-label-md text-label-md backdrop-blur-sm">
+              Group Travel
+            </span>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<div class="flex items-start justify-between gap-2">
+<h2 class="font-title-md text-title-md text-primary">Tempo Traveller</h2>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary-container font-label-sm text-label-sm">
+                Roof AC
+              </span>
+</div>
+<!-- Specs Chips -->
+<div class="mt-4 flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="airline_seat_recline_normal">airline_seat_recline_normal</span>
+                12+1 / 17+1 Seater
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="luggage">luggage</span>
+                10+ Bags
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary-container text-base" data-icon="ac_unit">ac_unit</span>
+                Full AC
+              </span>
+</div>
+<!-- Pricing & Minimum Distance -->
+<div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Indicative Rate</p>
+<p class="font-headline-sm text-headline-sm text-primary mt-0.5">₹XX/km</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Min. Distance</p>
+<p class="font-title-md text-title-md text-on-surface mt-0.5">XXX km/day</p>
+</div>
+</div>
+<button class="mt-6 w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 px-4 rounded-lg hover:bg-secondary-fixed-dim transition-colors duration-200 active:scale-95 transition-transform duration-150" onclick="openBookingModal('Tempo Traveller (Group Travel)')">
+              Book This Vehicle
+            </button>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-inverse-surface border-t border-primary-container dark:border-outline">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Brand Column -->
+<div class="md:col-span-2 space-y-4">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-secondary-container">
+<span class="material-symbols-outlined text-lg" data-icon="directions_car">directions_car</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-on-primary dark:text-inverse-on-surface">OM TOUR AND TRAVELS</span>
+</div>
+<p class="font-body-md text-body-md text-on-primary-container max-w-md">
+          Dependable cab, SUV, passenger van, and group travel arrangements across Bhopal, Madhya Pradesh, and outstation routes.
+        </p>
+</div>
+<!-- Quick Links -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Quick Links</h3>
+<ul class="space-y-2.5">
+<li><a class="text-on-primary-container dark:text-inverse-on-surface font-label-md text-label-md hover:text-secondary-container dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Home</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface font-label-md text-label-md hover:text-secondary-container dark:hover:text-secondary-fixed transition-colors duration-200" href="#">About Us</a></li>
+<li><a class="text-secondary-container dark:text-secondary-fixed font-semibold font-label-md text-label-md" href="#">Available Vehicles</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface font-label-md text-label-md hover:text-secondary-container dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Destinations</a></li>
+</ul>
+</div>
+<!-- Services & Contact -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Support</h3>
+<ul class="space-y-2.5">
+<li><a class="text-on-primary-container dark:text-inverse-on-surface font-label-md text-label-md hover:text-secondary-container dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Fare Chart</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface font-label-md text-label-md hover:text-secondary-container dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Services</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface font-label-md text-label-md hover:text-secondary-container dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-primary-container/60">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          © 2025 OM TOUR AND TRAVELS, Bhopal, Madhya Pradesh. All rights reserved.
+        </p>
+</div>
+</div>
+</footer>
+<!-- Quick Booking Inquiry Modal -->
+<div class="hidden fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm flex items-center justify-center p-4" id="booking-modal">
+<div class="bg-surface-container-lowest rounded-xl max-w-md w-full p-6 shadow-xl border border-outline-variant/60">
+<div class="flex items-center justify-between pb-4 border-b border-outline-variant/50">
+<h3 class="font-title-md text-title-md text-primary">Request Vehicle Booking</h3>
+<button aria-label="Close modal" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low" onclick="closeBookingModal()">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<form class="mt-4 space-y-4" onsubmit="submitBooking(event)">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Selected Vehicle</label>
+<input class="w-full h-12 px-3.5 rounded-lg bg-surface-container-low border border-outline-variant text-primary font-label-lg text-label-lg" id="modal-vehicle-name" readonly="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Your Name</label>
+<input class="w-full h-12 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 font-body-md text-body-md" placeholder="Enter full name" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Phone Number</label>
+<input class="w-full h-12 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 font-body-md text-body-md" placeholder="+91 XXXXX XXXXX" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Pickup Location &amp; Date</label>
+<input class="w-full h-12 px-3.5 rounded-lg bg-surface-container-lowest border border-outline-variant focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 font-body-md text-body-md" placeholder="e.g. Bhopal Junction, 25 Oct" required="" type="text"/>
+</div>
+<div class="hidden p-3 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-md text-label-md" id="booking-success">
+          Thank you! Your inquiry has been received. Our Bhopal desk will confirm availability shortly.
+        </div>
+<button class="w-full bg-secondary-container text-primary font-label-lg text-label-lg py-3 rounded-lg hover:bg-secondary-fixed-dim transition-colors" type="submit">
+          Confirm Inquiry
+        </button>
+</form>
+</div>
+</div>
+<script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    function filterVehicles(category) {
+      const cards = document.querySelectorAll('.vehicle-card');
+      const tabs = document.querySelectorAll('.filter-tab');
+
+      tabs.forEach(tab => {
+        if (tab.dataset.filter === category) {
+          tab.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+          tab.classList.add('bg-primary-container', 'text-on-primary');
+        } else {
+          tab.classList.remove('bg-primary-container', 'text-on-primary');
+          tab.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        }
+      });
+
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    function openBookingModal(vehicleName) {
+      document.getElementById('modal-vehicle-name').value = vehicleName;
+      document.getElementById('booking-success').classList.add('hidden');
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeBookingModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      document.getElementById('booking-success').classList.remove('hidden');
+      setTimeout(() => {
+        closeBookingModal();
+        e.target.reset();
+      }, 1800);
+    }
+  </script>
+</body></html>
